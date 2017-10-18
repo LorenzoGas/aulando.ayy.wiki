@@ -4,7 +4,7 @@
 https://goo.gl/PsvUTb
 
 ## Vision
-### Purpose and main features defined (short statements, bullets, similar to product description)
+### Purpose and main features
 L’idea per questa applicazione è quella di dare supporto agli studenti in cerca di orari per lezioni, docenti e un’aula libera
 Gli studenti potranno scrivere un messaggio al bot chiedendo:
 Quali aule sono libere al momento dalle alle
@@ -15,7 +15,7 @@ Orario per uno specifico corso di studi per il resto della giornata
 In quale aula un certa materia si terrà
 L’app si presenterà come un’applicazione di messaggistica in cui l’utente potrà ‘chattare’ con il bot.
 
-### Content for final demo defined
+### Content for final demo
 Interfaccia che permetta di chattare con il bot. 
 Saranno sviluppate le seguenti funzioni di base:
 Quali aule sono libere al momento dalle alle
@@ -44,7 +44,7 @@ Git flow
 Usando waffle organizziamo le nostre releases https://waffle.io/LorenzoGas/aulando.ayy
 
 ### Agreed means of communication inside the team (eg, google group)
-### Telegram
+Gruppo Telegram
 
 
 ### You have identified who does what in the project
