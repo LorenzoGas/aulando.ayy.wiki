@@ -15,6 +15,9 @@ L’idea per questa applicazione è quella di dare supporto agli studenti in cer
 
 L’app si presenterà come un’applicazione di messaggistica in cui l’utente potrà ‘chattare’ con il bot.
 
+### Interviste
+Abbiamo esposto la nostra idea ad altri studenti e amici di diversi poli trovando riscontro positivo nella stra grande maggioranza dei casi
+
 ### Content for first demo
 Interfaccia che permetta di chattare con il bot. 
 Saranno sviluppate le seguenti funzioni di base (V1):
