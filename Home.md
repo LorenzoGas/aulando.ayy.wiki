@@ -32,6 +32,7 @@ Saranno sviluppate le seguenti funzioni aggiuntive (V2):
 * Orario per uno specifico corso di studi per il resto della giornata
 * In quale aula si terrà un certa materia
 * Segnalazione problemi per una specifica aula
+
 Sará sviluppata una libreria che integra questi servizi in modo da renderli fruibili a sviluppatori terzi
 
 ### Why the system will be built. What problem it will solve or what opportunity is it meant to exploit?
