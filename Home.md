@@ -4,7 +4,6 @@
 https://goo.gl/PsvUTb
 
 ## Vision
-
 ### Purpose and main features defined (short statements, bullets, similar to product description)
 L’idea per questa applicazione è quella di dare supporto agli studenti in cerca di orari per lezioni, docenti e un’aula libera
 Gli studenti potranno scrivere un messaggio al bot chiedendo:
@@ -29,7 +28,7 @@ L’applicazione sfrutterà una mancanza nel sistema di gestione delle aule. Ess
 Il sistema verrà usato dagli studenti, dai docenti e dai frequentatori dell’università in cerca di un’aula in cui andare.
 
 ### Acceptance strategy
-
+Intervistare studenti chidendo la loro opinione ed eventuali miglioramenti
 
 ## Components/Architecture
 ### How to build it, using which components / APIs
@@ -42,7 +41,7 @@ database mysql con orario aule insegnamento
 Git flow
 
 ### Stories defined and mapped to 2 releases
-
+Usando waffle organizziamo le nostre releases https://waffle.io/LorenzoGas/aulando.ayy
 
 ### Agreed means of communication inside the team (eg, google group)
 ### Telegram
