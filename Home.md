@@ -15,11 +15,18 @@ L’idea per questa applicazione è quella di dare supporto agli studenti in cer
 
 L’app si presenterà come un’applicazione di messaggistica in cui l’utente potrà ‘chattare’ con il bot.
 
-### Content for final demo
+### Content for first demo
 Interfaccia che permetta di chattare con il bot. 
-Saranno sviluppate le seguenti funzioni di base:
+Saranno sviluppate le seguenti funzioni di base (V1):
 * Quali aule sono libere al momento dalle alle
 * Qual’é l’orario per una determinata aula 
+
+### Content for second demo
+Saranno sviluppate le seguenti funzioni aggiuntive (V2):
+* Quando e dove un docente fa ricevimento
+* Orario di una segreteria per un polo
+* Orario per uno specifico corso di studi per il resto della giornata
+* In quale aula si terrà un certa materia
 
 ### Why the system will be built. What problem it will solve or what opportunity is it meant to exploit?
 L’applicazione sfrutterà una mancanza nel sistema di gestione delle aule. Esso infatti, non permette di sapere (con facilità e velocità) in quale aula è possibile andare.
