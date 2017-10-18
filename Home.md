@@ -1,0 +1,59 @@
+# Aulando.ayy
+
+## Mockup
+https://goo.gl/PsvUTb
+
+## Vision
+
+### Purpose and main features defined (short statements, bullets, similar to product description)
+L’idea per questa applicazione è quella di dare supporto agli studenti in cerca di orari per lezioni, docenti e un’aula libera
+Gli studenti potranno scrivere un messaggio al bot chiedendo:
+Quali aule sono libere al momento dalle alle
+In che orario un’aula è occupata
+Quando e dove un docente fa ricevimento
+Orario di una segreteria per un polo
+Orario per uno specifico corso di studi per il resto della giornata
+In quale aula un certa materia si terrà
+L’app si presenterà come un’applicazione di messaggistica in cui l’utente potrà ‘chattare’ con il bot.
+
+### Content for final demo defined
+Interfaccia che permetta di chattare con il bot. 
+Saranno sviluppate le seguenti funzioni di base:
+Quali aule sono libere al momento dalle alle
+Qual’é l’orario per una determinata aula 
+
+### Why the system will be built. What problem it will solve or what opportunity is it meant to exploit?
+L’applicazione sfrutterà una mancanza nel sistema di gestione delle aule. Esso infatti, non permette di sapere (con facilità e velocità) in quale aula è possibile andare.
+
+### Who is going to use the system?
+Il sistema verrà usato dagli studenti, dai docenti e dai frequentatori dell’università in cerca di un’aula in cui andare.
+
+### Acceptance strategy
+
+
+## Components/Architecture
+### How to build it, using which components / APIs
+Le componenti che andremo ad utilizzare sono:
+api.ai
+database mysql con orario aule insegnamento
+
+## Organization
+### Branching strategy agreed
+Git flow
+
+### Stories defined and mapped to 2 releases
+
+
+### Agreed means of communication inside the team (eg, google group)
+### Telegram
+
+
+### You have identified who does what in the project
+
+## Delivery
+All this information must be accessible from a web page (you can use a github wiki or whatever you like)
+Link to this web page is inserted into the form we ask you to fill
+Contribution of each team member stated
+ 
+
+
