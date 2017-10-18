@@ -39,6 +39,11 @@ Il sistema verrà usato dagli studenti, dai docenti e dai frequentatori dell’u
 Intervistare studenti chidendo la loro opinione ed eventuali miglioramenti
 
 ## Components/Architecture
+* Filippo Nardin 178919
+* Lorenzo Gasperotti 180564
+* Michele Grisafi 180157
+* Riccardo Martinelli 180538
+* Alvise Sembenico 178017
 ### How to build it, using which components / APIs
 Le componenti che andremo ad utilizzare sono:
 api.ai
@@ -60,10 +65,3 @@ Gruppo Telegram
 All this information must be accessible from a web page (you can use a github wiki or whatever you like)
 Link to this web page is inserted into the form we ask you to fill
 Contribution of each team member stated
- 
-## Componenti
-* Filippo Nardin 178919
-* Lorenzo Gasperotti 180564
-* Michele Grisafi 180157
-* Riccardo Martinelli 180538
-* Alvise Sembenico 178017
