@@ -12,6 +12,7 @@ L’idea per questa applicazione è quella di dare supporto agli studenti in cer
 * Orario di una segreteria per un polo
 * Orario per uno specifico corso di studi per il resto della giornata
 * In quale aula un certa materia si terrà
+
 L’app si presenterà come un’applicazione di messaggistica in cui l’utente potrà ‘chattare’ con il bot.
 
 ### Content for final demo
