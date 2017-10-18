@@ -5,21 +5,20 @@ https://goo.gl/PsvUTb
 
 ## Vision
 ### Purpose and main features
-L’idea per questa applicazione è quella di dare supporto agli studenti in cerca di orari per lezioni, docenti e un’aula libera
-Gli studenti potranno scrivere un messaggio al bot chiedendo:
-Quali aule sono libere al momento dalle alle
-In che orario un’aula è occupata
-Quando e dove un docente fa ricevimento
-Orario di una segreteria per un polo
-Orario per uno specifico corso di studi per il resto della giornata
-In quale aula un certa materia si terrà
+L’idea per questa applicazione è quella di dare supporto agli studenti in cerca di orari per lezioni, docenti e un’aula libera. Gli studenti potranno scrivere un messaggio al bot chiedendo:
+* Quali aule sono libere al momento dalle alle
+* In che orario un’aula è occupata
+* Quando e dove un docente fa ricevimento
+* Orario di una segreteria per un polo
+* Orario per uno specifico corso di studi per il resto della giornata
+* In quale aula un certa materia si terrà
 L’app si presenterà come un’applicazione di messaggistica in cui l’utente potrà ‘chattare’ con il bot.
 
 ### Content for final demo
 Interfaccia che permetta di chattare con il bot. 
 Saranno sviluppate le seguenti funzioni di base:
-Quali aule sono libere al momento dalle alle
-Qual’é l’orario per una determinata aula 
+* Quali aule sono libere al momento dalle alle
+* Qual’é l’orario per una determinata aula 
 
 ### Why the system will be built. What problem it will solve or what opportunity is it meant to exploit?
 L’applicazione sfrutterà una mancanza nel sistema di gestione delle aule. Esso infatti, non permette di sapere (con facilità e velocità) in quale aula è possibile andare.
@@ -46,7 +45,6 @@ Usando waffle organizziamo le nostre releases https://waffle.io/LorenzoGas/aulan
 ### Agreed means of communication inside the team (eg, google group)
 Gruppo Telegram
 
-
 ### You have identified who does what in the project
 
 ## Delivery
@@ -54,5 +52,9 @@ All this information must be accessible from a web page (you can use a github wi
 Link to this web page is inserted into the form we ask you to fill
 Contribution of each team member stated
  
-
-
+## Componenti
+* Filippo Nardin 178919
+* Lorenzo Gasperotti 180564
+* Michele Grisafi 180157
+* Riccardo Martinelli 
+* Alvise Sembenico 
