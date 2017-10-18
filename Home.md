@@ -52,6 +52,7 @@ database mysql con orario aule insegnamento
 ## Organization
 ### Branching strategy agreed
 Git flow
+
 ![](http://www.joaobrito.pt/wp-content/uploads/2016/02/git-workflow.png)
 
 ### Stories defined and mapped to 2 releases
