@@ -23,6 +23,7 @@ Saranno sviluppate le seguenti funzioni di base (V1):
 
 ### Content for second demo
 Saranno sviluppate le seguenti funzioni aggiuntive (V2):
+* Login Utente  
 * Quando e dove un docente fa ricevimento
 * Orario di una segreteria per un polo
 * Orario per uno specifico corso di studi per il resto della giornata
