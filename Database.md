@@ -1,1 +1,1 @@
-![schema db](https://imgur.com/a/18AGQ)
+![schema db](https://s26.postimg.org/vywread95/db_schema.png)
