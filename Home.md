@@ -45,6 +45,7 @@ Il sistema verrà usato dagli studenti, dai docenti e dai frequentatori dell’u
 Intervistare studenti chidendo la loro opinione ed eventuali miglioramenti
 
 ## Components/Architecture
+### Members
 * Filippo Nardin 178919
 * Lorenzo Gasperotti 180564
 * Michele Grisafi 180157
