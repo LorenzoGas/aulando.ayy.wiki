@@ -76,7 +76,6 @@ Usando waffle organizziamo le nostre releases https://waffle.io/LorenzoGas/aulan
 ### Agreed means of communication inside the team (eg, google group)
 Gruppo Telegram
 
-### You have identified who does what in the project
 
 ## Delivery
 All this information must be accessible from a web page (you can use a github wiki or whatever you like)
