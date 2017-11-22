@@ -59,6 +59,8 @@ Le componenti che andremo ad utilizzare sono:
 * jQuery
 * Bootstrap
 
+### Server logic
+Il tutto sarà costituito da due server ed un client, il quale si interfaccia con il primo server di dialogflow il cui compito è dialogare con l'utente ed inoltrare le richieste, adeguatamente formattate, al secondo server. Quest'ultimo, pubblico e ben documentato, rappresenta le API vere e proprie, ovvero un insieme di servizi accessibili a chiunque che forniscono informazioni sugli orari e sulle aule. Entrambi i server saranno hostati su heroku
 ## Organization
 ### Branching strategy agreed
 Git flow
