@@ -1,2 +1,2 @@
 * [Vision](#vision)
-  * [Purpose](#purpose-and-main-features)
+ * [Purpose](#purpose-and-main-features)
