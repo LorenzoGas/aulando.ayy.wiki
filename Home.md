@@ -1,8 +1,5 @@
 # Aulando.ayy
 
-## Mockup
-https://goo.gl/PsvUTb
-
 ## Vision
 ### Purpose and main features
 L’idea per questa applicazione è quella di dare supporto agli studenti in cerca di orari per lezioni, docenti e un’aula libera. Gli studenti potranno scrivere un messaggio al bot chiedendo:
