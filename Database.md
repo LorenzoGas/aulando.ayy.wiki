@@ -1,1 +1,1 @@
-![database schema](https://ibb.co/henaYR)
+![schema db](https://ibb.co/henaYR)
