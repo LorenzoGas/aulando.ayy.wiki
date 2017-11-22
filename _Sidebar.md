@@ -7,6 +7,7 @@
 * [Components and Architecture](#componentsarchitecture)
   * [Members](#members)
   * [APIs and modules](#how-to-build-it-using-which-components--apis)
+  * [Server logic](#server-logic)
 * [Organization](#organization)
   * [Branching](#branching-strategy-agreed)
   * [Who is doing what](#who-is-doing-what)
