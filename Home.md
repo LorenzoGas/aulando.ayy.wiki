@@ -52,8 +52,11 @@ Intervistare studenti chidendo la loro opinione ed eventuali miglioramenti
 * Alvise Sembenico 178017
 ### How to build it, using which components / APIs
 Le componenti che andremo ad utilizzare sono:
-api.ai
-database mysql con orario aule insegnamento
+* dialogflow.ai
+* database mysql
+* node.js con diversi moduli(body-parser,express,mysql,...)
+* jQuery
+* Bootstrap
 
 ## Organization
 ### Branching strategy agreed
