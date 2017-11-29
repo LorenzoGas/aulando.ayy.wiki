@@ -20,6 +20,7 @@ Interfaccia che permetta di chattare con il bot.
 Saranno sviluppate le seguenti funzioni di base (V1):
 * Quali aule sono libere al momento dalle alle
 * Qual’é l’orario per una determinata aula 
+* Telegram Bot
 
 ### Content for second demo
 Saranno sviluppate le seguenti funzioni aggiuntive (V2):
