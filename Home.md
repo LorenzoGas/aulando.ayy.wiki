@@ -69,7 +69,7 @@ Git flow
 Usando waffle organizziamo le nostre releases https://waffle.io/LorenzoGas/aulando.ayy
 ### Who is doing what
 * **Sembenico Alvise**: graphic interface
-* **Grisafi Michele**: aulando.ayy API for the retrieval of data from the database
+* **Grisafi Michele**: aulando.ayy API for the retrieval of data from the database + Documentation
 * **Nardin Filippo**: dialogflow server for the communication with the aulando.ayy API
 * **Martinelli Riccardo**: dialogflow coding
 * **Gasperotti Lorenzo**: data retrieval
