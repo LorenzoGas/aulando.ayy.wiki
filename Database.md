@@ -1,1 +1,1 @@
-![schema db](https://s26.postimg.org/vywread95/db_schema.png)
+![schema db](https://s26.postimg.org/7pt4zwxp5/Capture.png)
