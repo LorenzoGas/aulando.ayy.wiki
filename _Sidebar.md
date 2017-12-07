@@ -4,6 +4,7 @@
   * [1 demo](#content-for-first-demo)
   * [2 demo](#content-for-second-demo)
   * [Why](#why-the-system-will-be-built-what-problem-it-will-solve-or-what-opportunity-is-it-meant-to-exploit)
+  * [Who is it for](#who-is-going-to-use-the-system)
 * [Components and Architecture](#componentsarchitecture)
   * [Members](#members)
   * [APIs and modules](#how-to-build-it-using-which-components--apis)
