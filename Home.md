@@ -18,7 +18,7 @@ Abbiamo esposto la nostra idea ad altri studenti e amici di diversi poli trovand
 ### Content for first demo
 Interfaccia che permetta di chattare con il bot. 
 Saranno sviluppate le seguenti funzioni di base (V1):
-* Quali aule sono libere al momento dalle alle
+* Quali aule sono libere al momento o in un determinato intervallo orario
 * Qual’é l’orario per una determinata aula 
 * Telegram Bot
 
@@ -37,7 +37,13 @@ Sará sviluppata una libreria che integra questi servizi in modo da renderli fru
 L’applicazione sfrutterà una mancanza nel sistema di gestione delle aule. Esso infatti, non permette di sapere (con facilità e velocità) in quale aula è possibile andare.
 
 ### Who is going to use the system?
-Il sistema verrà usato dagli studenti, dai docenti e dai frequentatori dell’università in cerca di un’aula in cui andare.
+Il sistema verrà usato dagli studenti, dai docenti e dai frequentatori dell’università in cerca di un’aula in cui andare. I dipartimenti supportati sono, attualmente:
+* Povo
+* Lettere e filosofia
+* Economia
+* Ingegneria civile, ambientale, meccanica
+* Psicologia e scienze cognitive
+* Sociologia e ricerca sociale
 
 ### Acceptance strategy
 Intervistare studenti chidendo la loro opinione ed eventuali miglioramenti
