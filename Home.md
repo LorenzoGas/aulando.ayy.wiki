@@ -58,13 +58,16 @@ Intervistare studenti chidendo la loro opinione ed eventuali miglioramenti
 ### How to build it, using which components / APIs
 Le componenti che andremo ad utilizzare sono:
 * dialogflow.ai
-* database mysql
-* node.js con diversi moduli(body-parser,express,mysql,...)
+* database mysql (hostato su raspberry pi)
+* node.js con diversi moduli (body-parser,express,mysql,js2xmlparser,path,jest)
 * jQuery
 * Bootstrap
+* Python con diversi moduli (JSON,requests,pymysql,datetime)
+* Heroku
+* Swagger, openapi 3.0
 
 ### Server logic
-Il tutto sarà costituito da due server ed un client, il quale si interfaccia con il primo server di dialogflow il cui compito è dialogare con l'utente ed inoltrare le richieste, adeguatamente formattate, al secondo server. Quest'ultimo, pubblico e ben documentato, rappresenta le API vere e proprie, ovvero un insieme di servizi accessibili a chiunque che forniscono informazioni sugli orari e sulle aule. Entrambi i server saranno hostati su heroku
+Il tutto sarà costituito da due server e due client (bot di telegram e bot sul web), i quali  hanno il compito di dialogare con l'utente interfacciandosi al primo server di DialogFlow; questo interpreterà le richieste verbali e le interpreterà opportunatamente creando a sua volta delle richieste da inviare al secondo server, pubblico e ben documentato, rappresentante le API vere e proprie, ovvero un insieme di servizi accessibili a chiunque che fornisce informazioni sugli orari e sulle aule. Entrambi i server saranno hostati su heroku. Il client web è invece hostato su Github Pages.
 ## Organization
 ### Branching strategy agreed
 Git flow
@@ -74,11 +77,11 @@ Git flow
 ### Stories defined and mapped to 2 releases
 Usando waffle organizziamo le nostre releases https://waffle.io/LorenzoGas/aulando.ayy
 ### Who is doing what
-* **Sembenico Alvise**: graphic interface
-* **Grisafi Michele**: aulando.ayy API for the retrieval of data from the database + Documentation
-* **Nardin Filippo**: dialogflow server for the communication with the aulando.ayy API
-* **Martinelli Riccardo**: dialogflow coding
-* **Gasperotti Lorenzo**: data retrieval
+* **Sembenico Alvise**: interfaccia grafica
+* **Grisafi Michele**: aulando.ayy API per il recupero di dati daldatabase + Documentazione api
+* **Nardin Filippo**: server dialogoflow per interfacciarsi con le API
+* **Martinelli Riccardo**: programmazione dialog flow e bot telegram
+* **Gasperotti Lorenzo**: recupero dati, creazione database
 
 ### Agreed means of communication inside the team (eg, google group)
 Gruppo Telegram
