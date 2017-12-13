@@ -16,11 +16,11 @@ L’app si presenterà come un’applicazione di messaggistica in cui l’utente
 Abbiamo esposto la nostra idea ad altri studenti e amici di diversi poli trovando riscontro positivo nella stra grande maggioranza dei casi
 
 ### Content for first demo
-Interfaccia che permetta di chattare con il bot. 
+Interfaccia che permetta di chattare con il bot. (https://lorenzogas.github.io/aulando.ayy/)
 Saranno sviluppate le seguenti funzioni di base (V1):
 * Quali aule sono libere al momento o in un determinato intervallo orario
 * Qual’é l’orario per una determinata aula 
-* Telegram Bot
+* Telegram Bot (@aulandoayy_bot)
 
 ### Content for second demo
 Saranno sviluppate le seguenti funzioni aggiuntive (V2):
