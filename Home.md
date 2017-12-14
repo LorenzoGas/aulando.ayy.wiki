@@ -15,7 +15,8 @@ L’app si presenterà come un’applicazione di messaggistica in cui l’utente
 ### Interviste
 Abbiamo esposto la nostra idea ad altri studenti e amici di diversi poli trovando riscontro positivo nella stra grande maggioranza dei casi
 
-### Content for first demo
+### Content first demo
+Documentazione: https://aulando-ayy.herokuapp.com/ (openapi: 3.0.0)
 Interfaccia che permetta di chattare con il bot. (https://lorenzogas.github.io/aulando.ayy/)
 Saranno sviluppate le seguenti funzioni di base (V1):
 * Quali aule sono libere al momento o in un determinato intervallo orario
